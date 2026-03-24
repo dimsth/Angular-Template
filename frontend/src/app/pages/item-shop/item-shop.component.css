@@ -1,0 +1,51 @@
+.main-container {
+    width: 100vw;
+    height: 100vh;
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: row;
+}
+
+.main-container .item-browser {
+    background-color: #636363;
+    width: 30%;
+}
+
+.main-container .item-browser .item-browser-title {
+    width: 100%;
+    height: 70px;
+    background-color: #1C1C1C;
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+
+.main-container .item-browser .item-browser-title p {
+    color: white;
+    margin: auto;
+    width: 50%;
+    text-align: center;
+    font-size: 150%;
+}
+
+.main-container .item-details {
+    width: 70%;
+    margin: 30px;
+}
+
+.main-container .item-details .row-container {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: row;
+}
+
+.main-container .item-details .row-container img {
+    border-radius: 20px;
+    margin-right: 20px;
+}
+
+.main-container .item-details .row-container p {
+    font-weight: bold;
+    font-size: x-large;
+}
